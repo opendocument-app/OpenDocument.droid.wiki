@@ -1,3 +1,13 @@
+# January 16, 2021
+
+Wow, it's been a year since the last progress update already!? What a year... Let's recap what happened in the craziest of all years:
+
+- Hired a company (appradar.com) to look at our ASO. After tweaking the title and keywords we haven't seen a significant increase in installs, but got a good outside view on our store performance. For example, they noticed that an increase in crashes (oops) caused an increase in bad ratings (obviously), which caused a quite substantial decrease in installs overall.
+- The same company moved on to A/B test a new set of screenshots which performed quite well (up to +7% CTR) and is now working on a new icon and feature graphic.
+- More recently we have improved our CI setup with a GitHub Action that runs some actual integration tests, powered by fastlane.
+- I have finally gotten around to fix the awful internal cache management, which triggered a broader refactor that also makes the "open with" and "share" feature much more robust. The said update is rolling out as of right now. Fingers crossed!
+- We have launched a paid version of our app on Android and a free version on iOS! Both perform better than expected and did not hurt store performance of the existing apps so far. It is very, very clear though that iOS users are more likely to pay for an app than Android users.
+
 # January 25, 2020
 
 Only two weeks passed since the last progress report, but - oh my - a lot happened in those two weeks:
